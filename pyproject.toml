@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpsl"
+version = "1.0.0"
+description = "Fourier Phase-Sensitive Loss for Text-Guided Diffusion Image Editing"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Hasseeb Ahmad Bhutta", email = "hbhutta.mscs23seecs@seecs.edu.pk"},
+    {name = "Muhammad Khuram Shahzad", email = "mkhuram.shahzad@seecs.edu.pk"},
+    {name = "Mehdi Hussain", email = "mehdi.hussain@seecs.edu.pk"},
+]
+keywords = [
+    "fourier-transform", "phase-amplitude-disentanglement",
+    "diffusion-models", "text-guided-editing", "loss-functions",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "diffusers>=0.29.0",
+    "transformers>=4.41.0",
+    "accelerate>=0.29.0",
+    "Pillow",
+    "tqdm",
+    "numpy",
+    "scipy",
+    "pandas",
+    "lpips",
+    "scikit-image",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/HassyP/FPSL-Fourier-Phase-Sensitive-Loss-for-Text-Guided-Diffusion-Image-Editing"
+Repository = "https://github.com/HassyP/FPSL-Fourier-Phase-Sensitive-Loss-for-Text-Guided-Diffusion-Image-Editing"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

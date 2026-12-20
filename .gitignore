@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Experiment outputs and model files
+results/
+edits/
+outputs/
+checkpoints/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# Local review notes (not part of the release)
+CHANGES_FOR_REVIEW.md

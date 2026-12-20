@@ -1,0 +1,20 @@
+# Versions marked "tested" were installed when the unit tests and the CPU
+# smoke test of this repository were run (Python 3.13). The remaining pins are
+# the latest releases at the time of writing and were NOT exercised here
+# (they are needed only by scripts/ and the batch example).
+# None of these pins is the environment that produced the paper's numbers.
+
+# tested
+torch==2.12.1
+torchvision==0.27.1
+diffusers==0.38.0
+transformers==5.12.1
+numpy==2.4.6
+Pillow==12.2.0
+tqdm==4.66.3
+# untested release pins
+accelerate==1.16.0
+scipy==1.18.1
+pandas==3.1.2
+lpips==0.1.4
+scikit-image==0.26.0
